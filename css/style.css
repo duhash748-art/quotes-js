@@ -1,0 +1,25 @@
+.fontSize {
+    font-family: "Anton", sans-serif;
+    font-size: 76px;
+    font-weight: 700;
+}
+
+.btn {
+    border: 2px solid gray;
+    padding: 20px 60px;
+}
+
+button {
+    transition: all 1s ease-in;
+}
+
+.btn:hover {
+    background-color: green;
+    border: 2px solid gray;
+}
+
+.fontSize1 {
+  font-family: "Karla", sans-serif;
+    font-size: 31px;
+ 
+}
